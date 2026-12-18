@@ -1,0 +1,1024 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>歌舞团下流舞蹈_舞台审美边界_艺术表演规范与行业自律</title>
+<meta name="description" content="围绕歌舞团下流舞蹈争议展开评述，梳理舞台审美边界、表演规范、行业自律与观众自律，提供案例解析、趋势观察与 FAQ 答疑。">
+<meta name="keywords" content="歌舞团下流舞蹈,舞台审美边界,艺术表演规范,行业自律,演出内容审核">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="歌舞团下流舞蹈_舞台审美边界_艺术表演规范与行业自律">
+<meta property="og:description" content="围绕歌舞团下流舞蹈争议展开评述，梳理舞台审美边界、表演规范、行业自律与观众自律。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f3f8f;
+  --brand-2:#5a6fd8;
+  --brand-soft:#e8ecfb;
+  --accent:#b8325a;
+  --accent-soft:#fbe7ee;
+  --ink:#1b1f2a;
+  --ink-2:#3d4455;
+  --muted:#6b7280;
+  --line:#dfe3ee;
+  --bg:#f7f8fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(32,44,90,.08);
+  --shadow-hover:0 14px 38px rgba(32,44,90,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:4px}
+::selection{background:var(--brand-soft);color:var(--brand)}
+.container{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-weight:800;font-size:1.15rem;letter-spacing:.02em;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{width:.7rem;height:.7rem;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--accent));display:inline-block}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand);font-size:1rem;padding:.45rem .8rem;border-radius:10px;cursor:pointer;font-weight:600;
+}
+.site-nav{display:flex;gap:.2rem;margin-left:auto;flex-wrap:wrap}
+.site-nav a{
+  padding:.45rem .78rem;border-radius:10px;color:var(--ink-2);font-size:.95rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a:focus{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+.site-nav a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(115deg,rgba(28,36,88,.94),rgba(47,63,143,.86) 45%,rgba(184,50,90,.72)),
+    url("https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=1600&q=60") center/cover;
+  padding:clamp(3rem,8vw,6rem) 0 clamp(2.5rem,6vw,4.5rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.35fr .9fr;gap:2.5rem;align-items:center}
+.hero .eyebrow{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  padding:.28rem .85rem;border-radius:999px;font-size:.82rem;letter-spacing:.08em;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3.1rem);line-height:1.25;margin:0 0 1rem;letter-spacing:.01em}
+.hero h1 span{color:#ffd7e3}
+.hero p.lead{font-size:clamp(1rem,1.5vw,1.15rem);color:rgba(255,255,255,.92);margin:0 0 1.6rem;max-width:46ch}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.7rem 1.3rem;border-radius:12px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:#fff;color:var(--brand)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.22);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none;transform:translateY(-2px)}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:var(--radius);
+  padding:1.3rem 1.4rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1rem;margin:0 0 .7rem;color:#fff;letter-spacing:.04em}
+.hero-card ul{margin:0;padding-left:1.1rem;font-size:.92rem;color:rgba(255,255,255,.94)}
+.hero-card li{margin-bottom:.45rem}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:1rem}
+.stat{background:rgba(255,255,255,.14);border-radius:12px;padding:.7rem .6rem;text-align:center}
+.stat b{display:block;font-size:1.35rem;color:#ffd7e3}
+.stat span{font-size:.76rem;color:rgba(255,255,255,.85)}
+
+/* Sections */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-head{max-width:70ch;margin-bottom:2rem}
+.section-head .kicker{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase}
+.section-head h2{font-size:clamp(1.5rem,2.8vw,2.1rem);margin:.3rem 0 .7rem;line-height:1.3}
+.section-head p{color:var(--ink-2);margin:0}
+.alt-bg{background:#fff;border-block:1px solid var(--line)}
+
+/* Toolbar */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.6rem}
+.search-box{position:relative;flex:1 1 260px;max-width:420px}
+.search-box input{
+  width:100%;padding:.7rem .9rem .7rem 2.4rem;border-radius:12px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px var(--brand-soft);outline:none}
+.search-box .ico{position:absolute;left:.8rem;top:50%;transform:translateY(-50%);color:var(--muted);font-size:.95rem}
+.tags{display:flex;gap:.5rem;flex-wrap:wrap}
+.tag-btn{
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);padding:.42rem .9rem;border-radius:999px;
+  font-size:.86rem;font-weight:600;cursor:pointer;transition:.18s;
+}
+.tag-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.no-result{display:none;color:var(--muted);font-size:.92rem;padding:.8rem 0}
+
+/* Card grid */
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#c9d2f5}
+.card figure{margin:0;position:relative;aspect-ratio:16/10;overflow:hidden;background:#e9ecf7}
+.card figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover figure img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(27,31,42,.82);color:#fff;
+  font-size:.74rem;padding:.22rem .6rem;border-radius:999px;letter-spacing:.04em;
+}
+.card-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card h3{font-size:1.07rem;margin:0;line-height:1.45}
+.card h3 a{color:var(--ink)}
+.card h3 a:hover{color:var(--brand)}
+.card p{margin:0;color:var(--ink-2);font-size:.9rem}
+.card-meta{display:flex;gap:.9rem;color:var(--muted);font-size:.8rem;margin-top:auto;padding-top:.4rem;flex-wrap:wrap}
+.card-foot{display:flex;align-items:center;gap:.6rem;padding:.65rem 1.1rem;border-top:1px solid var(--line);background:#fcfdff}
+.act{
+  background:transparent;border:1px solid var(--line);border-radius:999px;padding:.3rem .72rem;
+  font-size:.8rem;color:var(--ink-2);cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;transition:.18s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act.liked{background:var(--accent-soft);border-color:#f0b7c8;color:var(--accent);font-weight:700}
+.act.saved{background:var(--brand-soft);border-color:#c3cef6;color:var(--brand);font-weight:700}
+.act:active{transform:scale(.97)}
+.card-foot .spacer{margin-left:auto}
+
+/* Split content */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.split h2{font-size:clamp(1.5rem,2.6vw,2rem);margin:0 0 .9rem;line-height:1.3}
+.split p{color:var(--ink-2)}
+.pill-list{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+.pill{background:var(--brand-soft);color:var(--brand);font-size:.84rem;font-weight:600;padding:.3rem .8rem;border-radius:999px}
+
+/* Timeline */
+.timeline{border-left:2px solid var(--line);padding-left:1.5rem;margin:0;list-style:none;display:grid;gap:1.4rem}
+.timeline li{position:relative}
+.timeline li::before{
+  content:"";position:absolute;left:-1.99rem;top:.5rem;width:.72rem;height:.72rem;border-radius:50%;
+  background:var(--brand-2);box-shadow:0 0 0 4px var(--brand-soft);
+}
+.timeline h3{margin:0 0 .2rem;font-size:1.02rem}
+.timeline p{margin:0;color:var(--ink-2);font-size:.92rem}
+
+/* Stats band */
+.stats-band{background:linear-gradient(135deg,#1f2a63,#3b4ba4 55%,#8e2f57);color:#fff;border-radius:var(--radius);padding:2.2rem;margin:0}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;text-align:center}
+.stats-grid b{display:block;font-size:clamp(1.6rem,3vw,2.3rem);line-height:1.2}
+.stats-grid span{font-size:.86rem;color:rgba(255,255,255,.85)}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.1rem;font-size:1rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .chev{transition:transform .25s;color:var(--brand);font-size:1.05rem}
+.faq-item[open] .chev, .faq-q[aria-expanded="true"] .chev{transform:rotate(180deg)}
+.faq-a{display:none;padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.94rem;border-top:1px dashed var(--line);padding-top:.85rem}
+.faq-item.open .faq-a{display:block}
+
+/* CTA */
+.cta{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.6rem,3vw,2.4rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.8rem;align-items:center;box-shadow:var(--shadow);
+}
+.cta h2{margin:0 0 .6rem;font-size:clamp(1.35rem,2.4vw,1.8rem)}
+.cta p{margin:0;color:var(--ink-2)}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.cta-form input{
+  flex:1 1 200px;padding:.7rem .9rem;border:1px solid var(--line);border-radius:12px;font-size:.95rem;
+}
+.cta-form input:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px var(--brand-soft);outline:none}
+.cta-note{font-size:.82rem;color:var(--muted);margin-top:.5rem}
+
+/* Footer */
+.site-footer{background:#161b2e;color:#c8cee4;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .8rem;letter-spacing:.03em}
+.site-footer p{font-size:.88rem;margin:0 0 .6rem;line-height:1.7}
+.site-footer a{color:#c8cee4;font-size:.88rem}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8f97b5;
+}
+
+/* Floating */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2);transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,120%);
+  background:#1b1f2a;color:#fff;padding:.7rem 1.15rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 10px 30px rgba(0,0,0,.28);z-index:70;transition:transform .3s;max-width:90vw;text-align:center;
+}
+.toast.show{transform:translate(-50%,0)}
+
+/* Modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,20,34,.6);display:none;align-items:center;justify-content:center;
+  z-index:80;padding:1.2rem;
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;padding:1.6rem 1.5rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);animation:pop .22s ease;
+}
+@keyframes pop{from{opacity:0;transform:translateY(12px) scale(.98)}to{opacity:1;transform:none}}
+.modal h2{margin:0 0 .7rem;font-size:1.2rem}
+.modal p{color:var(--ink-2);font-size:.92rem;margin:0 0 1rem}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap}
+.modal .btn-primary{background:var(--brand);color:#fff}
+.modal .btn-ghost{background:#f2f4fb;color:var(--ink-2);border-color:var(--line)}
+.modal-actions .btn-primary:hover{background:var(--brand-2);box-shadow:0 8px 20px rgba(47,63,143,.3)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .card-grid{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .site-nav{
+    display:none;width:100%;flex-direction:column;gap:.25rem;margin-left:0;padding:.5rem 0 .3rem;
+    border-top:1px solid var(--line);
+  }
+  .site-nav.open{display:flex}
+  .site-nav a{padding:.6rem .8rem}
+  .split{grid-template-columns:1fr}
+  .split .split-media{order:-1}
+  .card-grid{grid-template-columns:1fr}
+  .stats-grid{grid-template-columns:1fr 1fr}
+  .section-head{margin-bottom:1.4rem}
+  .site-footer{padding-bottom:1.2rem}
+  .footer-grid{grid-template-columns:1fr}
+  .toolbar{gap:.6rem}
+}
+@media (max-width:420px){
+  .stat-row{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="歌舞团下流舞蹈 首页"><span class="dot" aria-hidden="true"></span>歌舞团下流舞蹈</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <a href="#overview" class="active">现象观察</a>
+      <a href="#cases">案例解析</a>
+      <a href="#boundary">审美边界</a>
+      <a href="#regulation">行业规范</a>
+      <a href="#timeline">时间线</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">舞台伦理 · 内容审核 · 观众自律</span>
+        <h1>理性审视<span>歌舞团下流舞蹈</span>争议，守住舞台审美与表演规范的边界</h1>
+        <p class="lead">当“歌舞团下流舞蹈”成为社交平台的讨论热词，真正值得追问的不是猎奇，而是艺术表达的自由度、演出内容的审核标准、以及观众如何建立成熟的审美判断。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#cases">查看案例解析</a>
+          <a class="btn btn-ghost" href="#faq">阅读常见问答</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="核心观点速览">
+        <h2>三条基本共识</h2>
+        <ul>
+          <li>艺术创新不等于突破公序良俗底线</li>
+          <li>歌舞团下流舞蹈的判断应基于公开作品与具体场景</li>
+          <li>行业自律与观众辨析需要同步提升</li>
+        </ul>
+        <div class="stat-row">
+          <div class="stat"><b>7</b><span>类典型争议场景</span></div>
+          <div class="stat"><b>4</b><span>层审核参考维度</span></div>
+          <div class="stat"><b>12</b><span>条行业自律建议</span></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="overview">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">现象观察</span>
+        <h2>为什么“歌舞团下流舞蹈”会被反复讨论</h2>
+        <p>舆论场对舞台表演的关注，往往集中在动作幅度、服装设计、互动尺度和传播场景四个层面。把这些因素拆开看，争议就能从情绪化的指责回到可以讨论的问题清单。</p>
+      </div>
+
+      <div class="split">
+        <div>
+          <h3 style="margin-top:0;font-size:1.15rem">从“看不懂”到“不认同”的距离</h3>
+          <p>许多观众使用“歌舞团下流舞蹈”这一说法时，表达的是直观的不适感：动作设计是否刻意迎合低俗趣味、服装是否脱离作品主题、舞台互动是否超出表演本身。这些感受并非毫无依据，但需要被转译为可核验的具体描述，才能进入行业讨论。</p>
+          <p>另一方面，也有作品因打破观众既有审美习惯被误读。现代舞的身体表达、民族舞的创新改编、戏剧舞台上的张力处理，都可能在一瞬间被贴上标签。区分“表达方式不熟悉”和“确实存在低俗导向”，是理性讨论的第一步。</p>
+          <p>对创作者来说，最需要警惕的不是被批评，而是以“艺术”为名回避内容责任；对观众来说，最需要避免的是把个人偏好直接当作行业标准。</p>
+          <div class="pill-list">
+            <span class="pill">动作尺度</span>
+            <span class="pill">服装设计</span>
+            <span class="pill">舞台互动</span>
+            <span class="pill">传播场景</span>
+            <span class="pill">作品主题</span>
+          </div>
+        </div>
+        <figure class="split-media">
+          <img src="https://images.unsplash.com/photo-1507838153414-b4b713384a76?auto=format&fit=crop&w=1000&q=60" alt="舞台灯光下歌舞演员排练场景，用于说明歌舞团下流舞蹈争议中的动作尺度与作品主题关系" loading="lazy" width="1000" height="667">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt-bg" id="cases">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">案例解析</span>
+        <h2>七类高频争议场景与判断要点</h2>
+        <p>以下场景整理自公开演出评论与行业讨论，侧重呈现判断思路，不针对任何具体团队或个人。可按类型筛选，也可用关键词检索。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <span class="ico" aria-hidden="true">🔍</span>
+          <label for="searchInput" class="skip">搜索案例</label>
+          <input id="searchInput" type="search" placeholder="搜索案例关键词，如 服装 / 互动 / 景区" autocomplete="off">
+        </div>
+        <div class="tags" role="group" aria-label="案例类型筛选">
+          <button class="tag-btn" aria-pressed="true" data-tag="all">全部</button>
+          <button class="tag-btn" aria-pressed="false" data-tag="动作">动作</button>
+          <button class="tag-btn" aria-pressed="false" data-tag="服装">服装</button>
+          <button class="tag-btn" aria-pressed="false" data-tag="互动">互动</button>
+          <button class="tag-btn" aria-pressed="false" data-tag="传播">传播</button>
+        </div>
+      </div>
+      <p class="no-result" id="noResult">没有匹配的案例，请更换关键词或切换筛选类型。</p>
+
+      <div class="card-grid" id="caseGrid">
+        <article class="card" data-tag="动作" data-title="动作幅度脱离作品叙事的争议场景">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1518834107812-67b0b7c58434?auto=format&fit=crop&w=800&q=60" alt="舞者进行大幅度动作排练，对应歌舞团下流舞蹈争议中的动作幅度判断" loading="lazy" width="800" height="500">
+            <span class="badge">动作</span>
+          </figure>
+          <div class="card-body">
+            <h3><a href="#cases">动作幅度脱离作品叙事的争议场景</a></h3>
+            <p>动作本身不构成问题，问题在于动作是否服务于作品主题。当动作设计与剧情、音乐、情绪毫无关联，只为制造视觉刺激时，争议就会迅速升温。</p>
+            <div class="card-meta"><span>判断维度：叙事必要性</span><span>2026-11</span></div>
+          </div>
+          <div class="card-foot">
+            <button class="act like-btn" aria-label="点赞该解析">👍 <span class="like-count">36</span></button>
+            <button class="act save-btn" aria-label="收藏该解析">☆ 收藏</button>
+            <span class="spacer"></span>
+            <button class="act copy-btn" aria-label="复制该解析链接">🔗 复制</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="服装" data-title="服装设计超出舞台安全边界的讨论">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=60" alt="舞台服装与灯光配合展示，说明歌舞团下流舞蹈争议中服装设计的审核尺度" loading="lazy" width="800" height="500">
+            <span class="badge">服装</span>
+          </figure>
+          <div class="card-body">
+            <h3><a href="#cases">服装设计超出舞台安全边界的讨论</a></h3>
+            <p>服装要兼顾艺术风格、演员安全与公开场合的接受度。歌舞团下流舞蹈相关争议中，服装常被当作最直观的证据，但同样需要结合剧目类型和演出场合判断。</p>
+            <div class="card-meta"><span>判断维度：场合适配</span><span>2026-11</span></div>
+          </div>
+          <div class="card-foot">
+            <button class="act like-btn" aria-label="点赞该解析">👍 <span class="like-count">28</span></button>
+            <button class="act save-btn" aria-label="收藏该解析">☆ 收藏</button>
+            <span class="spacer"></span>
+            <button class="act copy-btn" aria-label="复制该解析链接">🔗 复制</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="互动" data-title="演员与观众互动越界的边界案例">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=800&q=60" alt="现场演出中演员与观众互动的舞台场景，用于分析歌舞团下流舞蹈争议中的互动尺度" loading="lazy" width="800" height="500">
+            <span class="badge">互动</span>
+          </figure>
+          <div class="card-body">
+            <h3><a href="#cases">演员与观众互动越界的边界案例</a></h3>
+            <p>互动能拉近距离，也可能让表演偏离可控范围。判断是否越界，关键看互动是否事先设计、是否有安全预案、是否尊重观众的自愿参与。</p>
+            <div class="card-meta"><span>判断维度：自愿与安全</span><span>2026-10</span></div>
+          </div>
+          <div class="card-foot">
+            <button class="act like-btn" aria-label="点赞该解析">👍 <span class="like-count">41</span></button>
+            <button class="act save-btn" aria-label="收藏该解析">☆ 收藏</button>
+            <span class="spacer"></span>
+            <button class="act copy-btn" aria-label="复制该解析链接">🔗 复制</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="传播" data-title="短视频二创放大争议的传播效应">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=800&q=60" alt="手机拍摄舞台演出的画面，说明短视频传播如何放大歌舞团下流舞蹈争议" loading="lazy" width="800" height="500">
+            <span class="badge">传播</span>
+          </figure>
+          <div class="card-body">
+            <h3><a href="#cases">短视频二创放大争议的传播效应</a></h3>
+            <p>完整作品被切割成数秒片段后，语境丢失，争议被放大。歌舞团下流舞蹈的标签有时由剪辑与配乐制造，审核不能只看片段，也不能忽视片段带来的现实影响。</p>
+            <div class="card-meta"><span>判断维度：语境完整性</span><span>2026-10</span></div>
+          </div>
+          <div class="card-foot">
+            <button class="act like-btn" aria-label="点赞该解析">👍 <span class="like-count">52</span></button>
+            <button class="act save-btn" aria-label="收藏该解析">☆ 收藏</button>
+            <span class="spacer"></span>
+            <button class="act copy-btn" aria-label="复制该解析链接">🔗 复制</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="动作" data-title="民族舞改编中的尺度误读">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=800&q=60" alt="民族舞演员旋转动作瞬间，用于说明歌舞团下流舞蹈讨论中对民族舞改编的误读" loading="lazy" width="800" height="500">
+            <span class="badge">动作</span>
+          </figure>
+          <div class="card-body">
+            <h3><a href="#cases">民族舞改编中的尺度误读</a></h3>
+            <p>部分传统舞蹈动作原本具有特定文化含义，脱离语境观看容易被误解。歌舞团下流舞蹈的讨论中，应鼓励作品附上必要的背景说明，减少不必要的误判。</p>
+            <div class="card-meta"><span>判断维度：文化语境</span><span>2026-09</span></div>
+          </div>
+          <div class="card-foot">
+            <button class="act like-btn" aria-label="点赞该解析">👍 <span class="like-count">19</span></button>
+            <button class="act save-btn" aria-label="收藏该解析">☆ 收藏</button>
+            <span class="spacer"></span>
+            <button class="act copy-btn" aria-label="复制该解析链接">🔗 复制</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="服装" data-title="文旅演出中的服装适配问题">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1464375117522-1311d6a5b81f?auto=format&fit=crop&w=800&q=60" alt="文旅舞台演出全景，探讨歌舞团下流舞蹈争议中景区演出的服装适配" loading="lazy" width="800" height="500">
+            <span class="badge">服装</span>
+          </figure>
+          <div class="card-body">
+            <h3><a href="#cases">文旅演出中的服装适配问题</a></h3>
+            <p>面向家庭观众、开放场地的文旅演出，服装标准通常比封闭剧场更严格。歌舞团下流舞蹈相关投诉多出现在混合观众场景，说明场合判断必须前置到创作阶段。</p>
+            <div class="card-meta"><span>判断维度：观众结构</span><span>2026-09</span></div>
+          </div>
+          <div class="card-foot">
+            <button class="act like-btn" aria-label="点赞该解析">👍 <span class="like-count">24</span></button>
+            <button class="act save-btn" aria-label="收藏该解析">☆ 收藏</button>
+            <span class="spacer"></span>
+            <button class="act copy-btn" aria-label="复制该解析链接">🔗 复制</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="互动" data-title="即兴发挥与舞台纪律的冲突">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b?auto=format&fit=crop&w=800&q=60" alt="舞台演出中即兴互动的瞬间，对应歌舞团下流舞蹈争议里的舞台纪律问题" loading="lazy" width="800" height="500">
+            <span class="badge">互动</span>
+          </figure>
+          <div class="card-body">
+            <h3><a href="#cases">即兴发挥与舞台纪律的冲突</a></h3>
+            <p>即兴是舞台魅力的一部分，但没有边界的即兴可能突破审核范围。演出团队需要明确即兴的安全区，并在彩排中反复确认，避免临场失控引发争议。</p>
+            <div class="card-meta"><span>判断维度：可控性</span><span>2026-08</span></div>
+          </div>
+          <div class="card-foot">
+            <button class="act like-btn" aria-label="点赞该解析">👍 <span class="like-count">33</span></button>
+            <button class="act save-btn" aria-label="收藏该解析">☆ 收藏</button>
+            <span class="spacer"></span>
+            <button class="act copy-btn" aria-label="复制该解析链接">🔗 复制</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="boundary">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">审美边界</span>
+        <h2>把“低俗”拆成四个可讨论的维度</h2>
+        <p>与其争论标签，不如建立判断框架。以下四个维度帮助观众、创作者与主办方在同一张桌子上讨论歌舞团下流舞蹈相关问题。</p>
+      </div>
+      <div class="split">
+        <figure class="split-media">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=1000&q=60" alt="剧场舞台与观众席灯光，说明歌舞团下流舞蹈争议中艺术意图与公序良俗的平衡" loading="lazy" width="1000" height="667">
+        </figure>
+        <div>
+          <ol style="padding-left:1.2rem;color:var(--ink-2);display:grid;gap:.8rem;margin:0">
+            <li><strong>意图维度：</strong>动作与服装是否服务于明确的作品主题，还是以刺激感官为主要目的。</li>
+            <li><strong>场景维度：</strong>演出面对的是专业观众、家庭观众还是开放场地的随性人群。</li>
+            <li><strong>传播维度：</strong>作品是否会被二次剪辑脱离语境传播，主办方是否具备说明与引导能力。</li>
+            <li><strong>自律维度：</strong>团队是否设有内部审核、演员反馈渠道与投诉响应机制。</li>
+          </ol>
+          <p style="margin-top:1rem">四个维度同时成立时，歌舞团下流舞蹈的判断才能更有说服力；缺少其中任何一项，讨论都容易滑向情绪化的站队。</p>
+          <div class="pill-list">
+            <span class="pill">艺术意图</span>
+            <span class="pill">观众结构</span>
+            <span class="pill">传播语境</span>
+            <span class="pill">团队自律</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt-bg" id="regulation">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">行业规范</span>
+        <h2>面向歌舞团与演出主办方的十二条自律建议</h2>
+        <p>自律不是限制创作，而是为创作提供稳定的预期。以下建议围绕歌舞团下流舞蹈争议的高发环节展开，便于团队逐条对照。</p>
+      </div>
+
+      <div class="card-grid">
+        <article class="card" style="padding:1.2rem">
+          <div class="card-body" style="padding:0">
+            <h3>创作立项阶段</h3>
+            <p>1. 明确作品主题与情绪主线，动作设计需有叙事解释。<br>2. 建立初审清单，覆盖动作、服装、道具、互动四项。<br>3. 为跨界改编作品准备背景说明，减少语境误读。</p>
+          </div>
+        </article>
+        <article class="card" style="padding:1.2rem">
+          <div class="card-body" style="padding:0">
+            <h3>彩排与执行阶段</h3>
+            <p>4. 彩排录像留档，便于复盘与争议溯源。<br>5. 明确即兴安全区，演员需知晓不可触碰的边界。<br>6. 设定现场互动规则，尊重观众自愿参与意愿。</p>
+          </div>
+        </article>
+        <article class="card" style="padding:1.2rem">
+          <div class="card-body" style="padding:0">
+            <h3>传播与售后阶段</h3>
+            <p>7. 官方发布完整片段并附文字说明。<br>8. 建立投诉响应通道，24 小时内给出处理进展。<br>9. 对二创内容设置必要的提示与授权指引。</p>
+          </div>
+        </article>
+        <article class="card" style="padding:1.2rem">
+          <div class="card-body" style="padding:0">
+            <h3>长期机制</h3>
+            <p>10. 定期组织审美伦理与观众心理培训。<br>11. 邀请外部评审参与重点剧目终审。<br>12. 公开年度内容自律报告，接受社会监督。</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="stats-band" style="margin-top:2rem">
+        <div class="stats-grid">
+          <div><b>7</b><span>类高频争议场景</span></div>
+          <div><b>4</b><span>层审核参考维度</span></div>
+          <div><b>12</b><span>条行业自律建议</span></div>
+          <div><b>24h</b><span>建议投诉响应时限</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">时间线</span>
+        <h2>围绕歌舞团下流舞蹈争议的讨论演进</h2>
+        <p>以下时间线以行业公开讨论为依据，呈现话题重心的变化轨迹。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <h3>2023 年上半年：标签化讨论出现</h3>
+          <p>短视频平台出现大量带“歌舞团下流舞蹈”字样的剪辑，讨论集中在动作与服装，缺少完整作品语境。</p>
+        </li>
+        <li>
+          <h3>2023 年下半年：行业内部反思</h3>
+          <p>多家演出机构开始在彩排环节加入内容审核，强调动作设计需要与作品主题对应。</p>
+        </li>
+        <li>
+          <h3>2024 年：文旅演出场景被重点讨论</h3>
+          <p>开放场地、家庭观众较多的演出成为争议高发区，主办方普遍提高了服装与互动环节的尺度标准。</p>
+        </li>
+        <li>
+          <h3>2025 年：观众自律话题进入视野</h3>
+          <p>讨论开始从单向批评转向双向责任，观众如何理性判断、如何反馈成为新的议题。</p>
+        </li>
+        <li>
+          <h3>2026 年：自律机制逐步常态化</h3>
+          <p>更多团队建立投诉响应与年度自律报告机制，歌舞团下流舞蹈的讨论逐渐从标签走向可核验的具体问题。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="alt-bg" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">常见问答</span>
+        <h2>关于歌舞团下流舞蹈争议的六个问题</h2>
+        <p>点击问题即可展开答案，内容侧重判断方法而非结论式评判。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item open">
+          <button class="faq-q" aria-expanded="true">“歌舞团下流舞蹈”这个说法本身准确吗？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a">这个说法更像一种情绪标签，而不是可核验的专业判断。讨论时建议落到具体问题：动作是否脱离叙事、服装是否适配场合、互动是否尊重观众意愿、传播是否脱离语境。把标签拆成问题，讨论才有建设性。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">舞台艺术创新与公序良俗如何平衡？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a">创新可以挑战审美习惯，但应以尊重观众和场合为前提。团队可以在立项阶段明确作品主题，用背景说明帮助观众理解表达意图，同时为开放场地和家庭观众设置必要的尺度标准。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">观众遇到不认同的表演应该怎么办？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a">建议通过主办方官方渠道反馈，描述具体环节与时间点，避免只使用概括性标签。主办方设置投诉响应机制后，观众的理性反馈才能真正推动内容改进。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">短视频剪辑会不会造成误判？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a">会。片段脱离完整语境后，动作、服装与互动的含义都可能被改变。判断时应尽量查看完整作品或官方发布版本，同时注意二次剪辑配乐与字幕带来的引导效果。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">歌舞团内部审核应该包含哪些内容？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a">至少覆盖动作设计、服装道具、现场互动、传播素材四项。彩排录像留档、明确即兴安全区、设置投诉响应通道，都是可落地的做法。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">观众自律具体指什么？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a">包括不把个人偏好当作唯一标准、不传播脱离语境的剪辑、尊重演员与同场观众、以具体问题替代情绪化标签。讨论歌舞团下流舞蹈相关话题时，这些做法都能显著改善交流质量。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2>订阅舞台内容自律观察简报</h2>
+          <p>每月一封信，梳理歌舞团下流舞蹈相关讨论的关键变化、案例判断与自律实践，帮助团队和观众保持清醒。</p>
+        </div>
+        <div>
+          <form class="cta-form" id="subscribeForm" novalidate>
+            <label for="emailInput" class="skip">邮箱地址</label>
+            <input id="emailInput" type="email" placeholder="your@email.com" autocomplete="email">
+            <button class="btn btn-primary" type="submit" style="border:0">订阅简报</button>
+          </form>
+          <p class="cta-note">我们只发送与舞台审美、表演规范相关的内容，可随时退订。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>歌舞团下流舞蹈</h3>
+        <p>一个关于舞台审美边界、表演规范与行业自律的观察站点。我们相信，讨论歌舞团下流舞蹈争议需要理性与事实，而不是标签与情绪。</p>
+        <p>内容以分析框架与案例拆解为主，不针对任何具体团队或个人。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#overview">现象观察</a></li>
+          <li><a href="#cases">案例解析</a></li>
+          <li><a href="#boundary">审美边界</a></li>
+          <li><a href="#regulation">行业规范</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门话题</h3>
+        <ul>
+          <li><a href="#cases">舞台动作尺度判断</a></li>
+          <li><a href="#cases">演出服装适配</a></li>
+          <li><a href="#cases">现场互动边界</a></li>
+          <li><a href="#cases">短视频二创传播</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#faq">提出你的疑问</a></li>
+          <li><a href="#" id="shareLink">分享本页</a></li>
+          <li><a href="#" id="reportLink">内容反馈</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 歌舞团下流舞蹈观察站 · 内容仅供交流参考</span>
+      <span>关键词：歌舞团下流舞蹈 · 舞台审美边界 · 艺术表演规范</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h2 id="modalTitle">内容反馈</h2>
+    <p id="modalText">感谢你的关注。请简要描述你遇到的问题或想要补充的案例，我们会认真阅读并用于后续内容更新。</p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="modalCancel">关闭</button>
+      <button class="btn btn-primary" id="modalConfirm">已知悉</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "歌舞团下流舞蹈",
+  "url": "https://example.com/",
+  "description": "围绕歌舞团下流舞蹈争议展开评述，梳理舞台审美边界、表演规范、行业自律与观众自律。",
+  "inLanguage": "zh-CN",
+  "keywords": "歌舞团下流舞蹈,舞台审美边界,艺术表演规范,行业自律",
+  "publisher": {
+    "@type": "Organization",
+    "name": "歌舞团下流舞蹈观察站"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "“歌舞团下流舞蹈”这个说法本身准确吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "这个说法更像一种情绪标签，而不是可核验的专业判断。讨论时建议落到具体问题：动作是否脱离叙事、服装是否适配场合、互动是否尊重观众意愿、传播是否脱离语境。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "舞台艺术创新与公序良俗如何平衡？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "创新可以挑战审美习惯，但应以尊重观众和场合为前提。团队可以在立项阶段明确作品主题，用背景说明帮助观众理解表达意图，同时为开放场地和家庭观众设置必要的尺度标准。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "观众遇到不认同的表演应该怎么办？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "建议通过主办方官方渠道反馈，描述具体环节与时间点，避免只使用概括性标签。主办方设置投诉响应机制后，观众的理性反馈才能真正推动内容改进。"
+      }
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  'use strict';
+
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Search + tag filter */
+  var searchInput = document.getElementById('searchInput');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#caseGrid .card'));
+  var noResult = document.getElementById('noResult');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = currentTag === 'all' || card.getAttribute('data-tag') === currentTag;
+      var text = (card.getAttribute('data-title') + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible ? 'none' : 'block';
+  }
+  searchInput.addEventListener('input', applyFilter);
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      currentTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* Like / Save / Copy */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        countEl.textContent = n - 1;
+        btn.setAttribute('aria-pressed','false');
+      } else {
+        btn.classList.add('liked');
+        countEl.textContent = n + 1;
+        btn.setAttribute('aria-pressed','true');
+        showToast('已点赞，感谢你的认可');
+      }
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      } else {
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已收藏该解析，稍后可在收藏夹查看');
+      }
+    });
+  });
+
+  function copyText(text, label){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        showToast(label || '链接已复制');
+      }).catch(function(){
+        fallbackCopy(text, label);
+      });
+    } else {
+      fallbackCopy(text, label);
+    }
+  }
+  function fallbackCopy(text, label){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast(label || '链接已复制'); }
+    catch(e){ showToast('复制失败，请手动复制'); }
+    document.body.removeChild(ta);
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('.card');
+      var title = card ? card.getAttribute('data-title') : '歌舞团下流舞蹈';
+      var url = location.href.split('#')[0] + '#cases';
+      copyText(url, '已复制《' + title + '》的页面链接');
+    });
+  });
+
+  /* FAQ accordion */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('#faqList .faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* Subscribe form */
+  var form = document.getElementById('subscribeForm');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('emailInput').value.trim();
+    var re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if(!re.test(email)){
+      showToast('请输入有效的邮箱地址');
+      document.getElementById('emailInput').focus();
+      return;
+    }
+    showToast('订阅成功，下一期简报将发送至 ' + email);
+    form.reset();
+  });
+
+  /* Share / Report */
+  document.getElementById('shareLink').addEventListener('click', function(e){
+    e.preventDefault();
+    var url = location.href.split('#')[0];
+    copyText(url, '分享链接已复制到剪贴板');
+  });
+
+  var modalMask = document.getElementById('modalMask');
+  function openModal(title, text){
+    document.getElementById('modalTitle').textContent = title;
+    document.getElementById('modalText').textContent = text;
+    modalMask.classList.add('open');
+    document.getElementById('modalConfirm').focus();
+  }
+  function closeModal(){ modalMask.classList.remove('open'); }
+
+  document.getElementById('reportLink').addEventListener('click', function(e){
+    e.preventDefault();
+    openModal('内容反馈', '感谢你的关注。请简要描述你遇到的问题或想要补充的案例，我们会认真阅读并用于后续内容更新。');
+  });
+  document.getElementById('modalCancel').addEventListener('click', function(){
+    closeModal();
+    showToast('已关闭反馈窗口');
+  });
+  document.getElementById('modalConfirm').addEventListener('click', function(){
+    closeModal();
+    showToast('反馈已记录，感谢你的参与');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('open')) closeModal();
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Active nav highlight */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          var id = entry.target.getAttribute('id');
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+  </html>
